@@ -1,0 +1,33 @@
+{
+ "n": 5911,
+ "name": "Rural Irrigation Organizer",
+ "function": "Calculator for water depth and watering shift",
+ "palette": "#fb8500",
+ "layout": "rail",
+ "port": 59110,
+ "defaults": [
+  20.0,
+  5.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  15.0,
+  1.88,
+  20.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (irrigation tasks)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 14 q24 30 24 48 a24 24 0 1 1-48 0 q0-18 24-48 Z\" fill=\"none\" stroke=\"#fb8500\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M20 104 h80 M34 92 v12 M60 92 v12 M86 92 v12\" stroke=\"#fb8500\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
